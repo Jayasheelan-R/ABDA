@@ -1,0 +1,20 @@
+$hospital
+$hospital$sd
+           Estimate  Est.Error       Q2.5     Q97.5
+Intercept 0.1311049 0.01879909 0.09976277 0.1743208
+
+
+$unit
+$unit$sd
+           Estimate Est.Error       Q2.5     Q97.5
+Intercept 0.2066561 0.1323841 0.07226281 0.5793107
+
+
+$residual__
+$residual__$sd
+ Estimate   Est.Error      Q2.5     Q97.5
+ 0.683773 0.002466722 0.6790144 0.6887611
+
+
+
+
